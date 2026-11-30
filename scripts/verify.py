@@ -78,7 +78,7 @@ def check_contract(readme: str, registry: dict) -> list[str]:
         "**AOSP** (engineering programme)",
         "**[CORA]",
         "**[iKant-EDU](https://github.com/Luke883i/iKant-EDU)**",
-        "Experimental; research and runtime evidence remain repository-local."
+        "Experimental; research and runtime evidence remain repository-local.",
         "**EVRIA**",
         "**EXPERIMENTAL ONLY**",
         "not enterprise-ready",
