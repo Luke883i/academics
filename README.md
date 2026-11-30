@@ -34,7 +34,7 @@ The objective is practical: make AI-assisted work useful while retaining sources
 | AOSP initiative | Role within the programme | Status and limits |
 | --- | --- | --- |
 | **[CORA](https://github.com/Luke883i/cora)** | Flagship engineering method and optional local Python CLI | Experimental; benefits for non-specialists and superiority over strong checklists remain unproven. |
-| **iKant-EDU** | Cognitive coordination research and Node.js runtime | Experimental; first release targeted for Q1 2027, subject to validation. |
+| **[iKant-EDU](https://github.com/Luke883i/iKant-EDU)** | Cognitive coordination research and Node.js runtime | Experimental; research and runtime evidence remain repository-local. |
 | **EVRIA** | Proposed epistemic operating environment, with iKant as intended meta-controller | Envisioned; native integration and safe deployment are not demonstrated. |
 | **⚠ [ICTC](https://github.com/Luke883i/ictc), [Teddy](https://github.com/Luke883i/teddy), [LUMEN](https://github.com/Luke883i/lumen), [NILO](https://github.com/Luke883i/NILO), [Juriscribe](https://github.com/Luke883i/juriscribe)** | Independent application prototypes developed with replaceable coding agents using CORA-METHOD | **EXPERIMENTAL ONLY** — not enterprise-ready; safe enterprise use and certification are not claimed. Juriscribe is closed and unmaintained. |
 
@@ -83,11 +83,10 @@ Target-owned tests must run in an approved environment. Missing runtime evidence
 
 ## Cognitive research and runtime (iKant-EDU)
 
-**iKant-EDU** is an experimental **Node.js ≥22.13** cognitive-coordination system. One `cognitiveTurn` core combines semantic, epistemic, planning, social and reflective faculties; **StateVault** owns bounded state and memory. A replaceable language provider supplies text, not authority.
+**[iKant-EDU](https://github.com/Luke883i/iKant-EDU)** is an experimental **Node.js ≥22.13** cognitive-coordination system. One `cognitiveTurn` core combines semantic, epistemic, planning, social and reflective faculties; **StateVault** owns bounded state and memory. A replaceable language provider supplies text, not authority.
 
 Runtime surfaces include local Node tests, **MCP stdio**, HTTP/demo and session-chat adapters, and an opt-in **OpenAI Responses API** bridge requiring credentials and permission. A ChatGPT prompt does not automatically connect the native host to Node. The proposed five-arm same-model test has not established independent utility or causal uplift.
 
-**First-release target: Q1 2027, subject to validation.** The public [iKant_EDU](https://github.com/Luke883i/iKant_EDU) is a distinct research line, **not** the private iKant-EDU runtime or a demonstrated public release.
 
 ## Proposed epistemic operating environment (EVRIA)
 

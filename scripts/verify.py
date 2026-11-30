@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SCHEMA = "roa-research-programme/v3"  # retained for cross-repository readers
 PUBLIC = (
     "academics", "ROA", "cora", "ictc", "juriscribe",
-    "iKant_EDU", "lumen", "teddy", "NILO",
+    "iKant_EDU", "lumen", "teddy", "NILO",  # retained registry ID, not current public link
 )
 THESIS_BLOBS = {
     2009: ("theses/2009-game-theory-social-negotiations.pdf", "b263a67194b2e0f502a2acdea72cbc9ceca05fe2"),
@@ -54,7 +54,6 @@ def check_contract(readme: str, registry: dict) -> list[str]:
         require(phrase in readme[:700], "authority-boundary:" + phrase)
     for phrase in ("flagship", "CORA", "product", "software", "repository",
                    "Git blobs", "mutation", "reassessed", "iKant-EDU",
-                   "First-release target: Q1 2027", "subject to validation",
                    "Gianluca Conte", "Closed and unmaintained"):
         require(phrase in readme, "missing:" + phrase)
     # Public entrypoint: seven bounded sections in the user's chosen order.
@@ -78,8 +77,8 @@ def check_contract(readme: str, registry: dict) -> list[str]:
         "**ROA** (theoretical research)",
         "**AOSP** (engineering programme)",
         "**[CORA]",
-        "**iKant-EDU**",
-        "first release targeted for Q1 2027, subject to validation",
+        "**[iKant-EDU](https://github.com/Luke883i/iKant-EDU)**",
+        "Experimental; research and runtime evidence remain repository-local.",
         "**EVRIA**",
         "**EXPERIMENTAL ONLY**",
         "not enterprise-ready",
@@ -117,8 +116,17 @@ def check_contract(readme: str, registry: dict) -> list[str]:
             "checklist-comparator-boundary")
     require("16/16 fixed cases" in readme and "no people were tested" in readme,
             "research-negative-evidence")
-    require("private iKant-EDU runtime" in readme
-            and "public [iKant_EDU]" in readme, "edu-repository-distinction")
+    # The README links to the current public project. Preserve the legacy registry
+    # identifier until downstream consumers can be audited separately.
+    edu_start = readme.find("## Cognitive research and runtime (iKant-EDU)")
+    edu_end = readme.find("## Proposed epistemic operating environment (EVRIA)", edu_start)
+    edu_section = readme[edu_start:edu_end] if edu_start >= 0 and edu_end > edu_start else ""
+    require("[iKant-EDU](https://github.com/Luke883i/iKant-EDU)" in edu_section,
+            "edu-current-public-route")
+    require("https://github.com/Luke883i/iKant_EDU" not in readme,
+            "edu-obsolete-public-route")
+    require(not re.search(r"(?i)first[ -]release target(?:ed)?|Q1 2027", readme),
+            "edu-release-forecast")
     require("to-be" in readme and "meta-controller" in readme
             and "verified integration" in readme, "evria-future-boundary")
     for sha in (
@@ -144,8 +152,8 @@ def check_contract(readme: str, registry: dict) -> list[str]:
             len(set(repos)) == len(rows), "membership-uniqueness")
     require(set(PUBLIC) <= set(ids), "public-membership")
     for slug in PUBLIC:
-        if slug == "academics":
-            continue  # A public hub need not self-link; preserve the manual editorial choice.
+        if slug in ("academics", "iKant_EDU"):
+            continue  # Hub self-link optional; legacy iKant ID is not the current route.
         require("https://github.com/Luke883i/" + slug in readme, "public-route:" + slug)
     edges = registry.get("relations", [])
     require(len(edges) == 3 and

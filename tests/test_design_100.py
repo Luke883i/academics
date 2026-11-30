@@ -46,7 +46,8 @@ CONTENT_ALTERNATIVES = (
         "f98690d0b19b9e40dae05ebfccb70afedaee2bbc",
         "0000000000000000000000000000000000000000")),
     ("unearned-release", lambda r: r.replace(
-        "First-release target: Q1 2027", "Released: Q1 2027", 1)),
+        "Experimental; research and runtime evidence remain repository-local.",
+        "Released; independently validated and production-ready.", 1)),
     ("thesis-link-omitted", lambda r: r.replace(
         "theses/2025-reticular-local-abstraction.pdf", "theses/missing-2025.pdf")),
 )
