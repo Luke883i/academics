@@ -36,7 +36,14 @@ class ProgrammeContractTests(unittest.TestCase):
             "cora-route": self.readme.replace(
                 "https://github.com/Luke883i/cora", "https://example.invalid/cora"),
             "release-overclaim": self.readme.replace(
-                "subject to validation", "already validated", 1),
+                "Experimental; research and runtime evidence remain repository-local.",
+                "Released; independently validated and production-ready.", 1),
+            "old-edu-route": self.readme.replace(
+                "https://github.com/Luke883i/iKant-EDU",
+                "https://github.com/Luke883i/iKant_EDU"),
+            "release-forecast": self.readme.replace(
+                "## Cognitive research and runtime (iKant-EDU)",
+                "## Cognitive research and runtime (iKant-EDU)\n\nFirst-release target: Q1 2027", 1),
             "programme-map-omission": self.readme.replace(
                 "### Programme structure", "### Programme directory", 1),
             "uncertified-prototype-overclaim": self.readme.replace(
@@ -48,6 +55,7 @@ class ProgrammeContractTests(unittest.TestCase):
         }
         for name, text in text_mutants.items():
             with self.subTest(mutation=name):
+                self.assertNotEqual(text, self.readme, "no-op mutation: " + name)
                 self.assertTrue(verify.check_contract(text, self.registry), name)
         mutations = {}
         r = copy.deepcopy(self.registry)
