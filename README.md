@@ -1,6 +1,14 @@
 <!-- programme-header:v2 -->
 > **AOSP programme** — [ROA theory](https://github.com/Luke883i/ROA) · [CORA engineering](https://github.com/Luke883i/cora). Every repository is independently readable. Membership does not imply formal derivation, shared runtime, scientific validation, certification, or production readiness. Repository-local code, evidence, and governance remain authoritative.
 
+# AOSP — Augmented Ontological Semantic Platforms
+
+**Justified decisions under incomplete information.**
+
+*From economic decision-making to the governance of knowledge and artificial action.*
+
+AOSP explores how bounded human and artificial observers can acquire knowledge, assess evidence and justify decisions and actions under uncertainty and resource constraints. This is a research question, not a claim of scientific validation.
+
 ## Founder and academic trajectory
 
 **Gianluca Conte** — Multidisciplinary team leader across consulting, pharmaceuticals, healthcare and higher education, including C-level coordination. Combines audit, compliance and information-security work with accounting, statistics, applied mathematics and responsible-AI research. Contributes to professional communities and standards; interested in philosophy of science, travel and well-being.
@@ -13,7 +21,7 @@
 | **2022** | University of Milan | M.Sc. Cybersecurity; information-security organization, governance and control | [Security organization, governance and control](theses/2022-information-security-governance.pdf) |
 | **2025** | University of Udine | Postgraduate diploma, Philosophy of AI & Information; reticular representations | [Reticular local abstraction and epistemic convolutions](theses/2025-reticular-local-abstraction.pdf) |
 
-These original PDFs document the author's academic trajectory; they do not prove the later theory or validate software. Qualifications and profile are author-reported.
+Read retrospectively, these topics connect decisions over time, strategic interaction, organizational assurance, security governance and bounded representations. This is an interpretive research trajectory, not a formal derivation from the theses. These original PDFs document the author's academic trajectory; they do not prove the later theory or validate software. Qualifications and profile are author-reported.
 
 ## Theoretical research programme (ROA)
 
@@ -36,7 +44,7 @@ The objective is practical: make AI-assisted work useful while retaining sources
 | **[CORA](https://github.com/Luke883i/cora)** | Flagship engineering method and optional local Python CLI | Experimental; benefits for non-specialists and superiority over strong checklists remain unproven. |
 | **[iKant-EDU](https://github.com/Luke883i/iKant-EDU)** | Cognitive coordination research and Node.js runtime | Experimental; research and runtime evidence remain repository-local. |
 | **EVRIA** | Proposed epistemic operating environment, with iKant as intended meta-controller | Envisioned; native integration and safe deployment are not demonstrated. |
-| **⚠ [ICTC](https://github.com/Luke883i/ictc), [Teddy](https://github.com/Luke883i/teddy), [LUMEN](https://github.com/Luke883i/lumen), [NILO](https://github.com/Luke883i/NILO), [Juriscribe](https://github.com/Luke883i/juriscribe)** | Independent application prototypes developed with replaceable coding agents using CORA-METHOD | **EXPERIMENTAL ONLY** — not enterprise-ready; safe enterprise use and certification are not claimed. Juriscribe is closed and unmaintained. |
+| **⚠ [ICTC](https://github.com/Luke883i/ictc), [Teddy](https://github.com/Luke883i/teddy), [LUMEN](https://github.com/Luke883i/lumen), [NILO](https://github.com/Luke883i/NILO), [Juriscribe](https://github.com/Luke883i/juriscribe)** | Independent AI-agent software-development learning experiments using iKant/CORA in ChatGPT Edu / Projects | **EXPERIMENTAL ONLY** — not production-ready or enterprise candidates; not enterprise-ready; safe enterprise use and certification are not claimed. Juriscribe is closed and unmaintained. |
 
 ## Evidence-led software engineering (CORA)
 
@@ -67,7 +75,7 @@ flowchart LR
     R -. "not automatic product proof" .-> P
 ```
 
-CORA derives **conjunctive acceptance criteria** from the intended result: source requirements, executable behaviour and any independent user or external checks must each have appropriate evidence. Work proceeds in small, reversible changes; after every change, the requirements, dependencies and remaining tests are reassessed.
+CORA specializes the programme's research question in engineering decisions. Choosing which evidence to acquire next is a research problem; economic optimization and human benefit have not been established. CORA derives **conjunctive acceptance criteria** from the intended result: source requirements, executable behaviour and any independent user or external checks must each have appropriate evidence. Work proceeds in small, reversible changes; after every change, the requirements, dependencies and remaining tests are reassessed.
 
 | Engineering technique | How it is applied | Evidence boundary |
 | --- | --- | --- |
@@ -96,7 +104,7 @@ A local browser/journal pilot exists, but there is **no verified integration** o
 
 ## Experimental applications and engineering lessons
 
-**ICTC, TEDDY, Juriscribe, NILO and LUMEN are experimental prototypes: not enterprise-ready, safe enterprise use has not been demonstrated or claimed, and no independent enterprise certification or production-security assurance is claimed.** They illustrate iterative work with **replaceable AI coding agents using CORA-METHOD**, not proof that CORA authored or executed each historical commit. **Closed and unmaintained:** Juriscribe is not suitable for legal or professional reliance.
+**ICTC, TEDDY, Juriscribe, NILO and LUMEN are experimental prototypes: not enterprise-ready, safe enterprise use has not been demonstrated or claimed, and no independent enterprise certification or production-security assurance is claimed.** They are learning laboratories for AI-assisted software development, using iKant/CORA in ChatGPT Edu / Projects and **replaceable AI coding agents using CORA-METHOD**, not proof that CORA authored or executed each historical commit. Learning, cross-project transfer and cost-effectiveness remain research hypotheses. **Closed and unmaintained:** Juriscribe is not suitable for legal or professional reliance.
 
 | Prototype | Engineering lesson | Original Git source |
 | --- | --- | --- |

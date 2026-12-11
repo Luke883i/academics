@@ -50,6 +50,20 @@ class ProgrammeContractTests(unittest.TestCase):
                 "**EXPERIMENTAL ONLY**", "**ENTERPRISE READY**", 1),
             "editorial-prompt-trace": self.readme.replace(
                 "### From requirements to evidence", "### Two horizontal diagrams", 1),
+            "research-claim": self.readme.replace(
+                "Justified decisions under incomplete information.",
+                "Guaranteed correct decisions.", 1),
+            "research-lineage": self.readme.replace(
+                "interpretive research trajectory, not a formal derivation from the theses",
+                "formal derivation from the theses", 1),
+            "learning-lab-production": self.readme.replace(
+                "not production-ready or enterprise candidates",
+                "production-ready enterprise candidates", 1),
+            "learning-lab-host": self.readme.replace(
+                "using iKant/CORA in ChatGPT Edu / Projects", "using iKant/CORA", 1),
+            "research-benefit": self.readme.replace(
+                "economic optimization and human benefit have not been established",
+                "economic optimization and human benefit are established", 1),
             "academic-link": self.readme.replace(
                 "theses/2025-reticular-local-abstraction.pdf", "theses/lost.pdf"),
         }

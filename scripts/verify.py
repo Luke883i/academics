@@ -116,6 +116,24 @@ def check_contract(readme: str, registry: dict) -> list[str]:
             "checklist-comparator-boundary")
     require("16/16 fixed cases" in readme and "no people were tested" in readme,
             "research-negative-evidence")
+    # New research identity is a bounded claim, not scientific validation.
+    intro = readme.split("## Founder and academic trajectory", 1)[0]
+    require(all(x in intro for x in (
+        "**Justified decisions under incomplete information.**",
+        "From economic decision-making to the governance of knowledge and artificial action.",
+        "This is a research question, not a claim of scientific validation.",
+    )), "research-claim-boundary")
+    trajectory = readme.split("## Founder and academic trajectory", 1)[-1].split(
+        "## Theoretical research programme (ROA)", 1)[0]
+    require("interpretive research trajectory, not a formal derivation from the theses"
+            in trajectory, "research-lineage-boundary")
+    require(all(x in overview for x in (
+        "using iKant/CORA in ChatGPT Edu / Projects",
+        "not production-ready or enterprise candidates",
+    )), "learning-lab-scope")
+    require("economic optimization and human benefit have not been established" in readme
+            and "Learning, cross-project transfer and cost-effectiveness remain research hypotheses"
+            in readme, "research-benefit-boundary")
     # The README links to the current public project. Preserve the legacy registry
     # identifier until downstream consumers can be audited separately.
     edu_start = readme.find("## Cognitive research and runtime (iKant-EDU)")
