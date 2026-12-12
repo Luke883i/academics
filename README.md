@@ -3,11 +3,13 @@
 
 # AOSP — Augmented Ontological Semantic Platforms
 
+![AOSP programme — academics, ROA, iKant and CORA; experimental research, not scientific validation](.github/aosp-programme.svg)
+
 **Justified decisions under incomplete information.**
 
 *From economic decision-making to the governance of knowledge and artificial action.*
 
-AOSP explores how bounded human and artificial observers can acquire knowledge, assess evidence and justify decisions and actions under uncertainty and resource constraints. This is a research question, not a claim of scientific validation.
+AOSP explores how bounded human and artificial observers can acquire knowledge, assess evidence and justify decisions and actions under uncertainty and resource constraints. **An answer is not enough: preserve what can justify, challenge and revise it.** A representation sufficient for a present answer may lose distinctions needed for a future revision. ROA investigates this problem; iKant-EDU makes selected cognitive transitions governable; CORA makes engineering transitions falsifiable and reviewable. The proposed novelty is the operational composition of established mechanisms, not a new theory of computability or cryptography. This is a research question, not a claim of scientific validation.
 
 ## Founder and academic trajectory
 
@@ -33,7 +35,7 @@ A model's description is not the world; an AI answer is not automatically eviden
 
 **AOSP (Augmented Ontological Semantic Platforms)** is the umbrella programme for experiments in persistent knowledge, governable cognition, AI-assisted software engineering and domain applications. Its participants are independently governed repositories—not a single deployed platform.
 
-The objective is practical: make AI-assisted work useful while retaining sources, authority boundaries, known gaps and the evidence required to justify decisions. Potential applications include financial and internal audit, risk and compliance, professional services, enterprise knowledge management and education. These are prospective markets, not claims of professional certification or autonomous audit judgement.
+The objective is practical: make AI-assisted work useful while retaining sources, authority boundaries, known gaps and the evidence required to justify decisions. High-leverage research settings include **highly regulated financial services** (bank ICT risk, financial-statement audit and model-risk evidence), **healthcare and pharmaceuticals** (controlled-document revision), **cybersecurity and critical infrastructure** (incident evidence and controlled changes), and **public procurement and professional compliance** (traceable requirements and human decisions). Science, education and enterprise knowledge management are further settings. These are prospective uses, not validated installations, professional certification or autonomous audit judgement.
 
 ### Programme structure
 
@@ -87,13 +89,15 @@ Target-owned tests must run in an approved environment. Missing runtime evidence
 
 [CORA-METHOD](https://github.com/Luke883i/cora) can guide ChatGPT Projects (including eligible Plus and Edu plans). A Project prompt or ZIP **is not a runner**. Real writing, runtime tests and CORA-ENGINE require authorized tools, actual Git and a separate approved runner. Source evidence, runtime proof, reviewer identity and release authority remain distinct.
 
+**Author-reported engineering case — one FTE, non-programmer.** In the author's account, CORA-METHOD enabled a single non-specialist IT operator to direct the creation and evolution of iKant-EDU: open a ChatGPT Edu Project, attach the pinned CORA prompt and source ZIP, configure iKant-EDU as a separate target, express outcomes in ordinary language, guide study and backward acceptance criteria, authorize reversible Git changes and native tests, inspect failures and CI, then separately approve any merge or runtime deployment. Actual iKant operation requires its own verified Node handoff and carrier. The [initial public iKant-EDU integration](https://github.com/Luke883i/iKant-EDU/commit/ed9f1db6ea81c66e4510c5aea9dc553cc590c7de) and [later semantic hardening](https://github.com/Luke883i/iKant-EDU/blob/1ece6d3147c53e83e62b5e3df3d4cb603597f0b6/README.md) evidence a real source trajectory, not measured staffing, human hours, exclusive AI authorship or causal productivity. [CORA adoption](https://github.com/Luke883i/cora/blob/6e22d7d0f75829d4fceed442416cd2bf532f22b5/docs/AGENT_ADOPTION.md) · [iKant handoff](https://github.com/Luke883i/iKant-EDU/blob/1ece6d3147c53e83e62b5e3df3d4cb603597f0b6/project/INSTALL_SESSION_CHAT.md).
+
 **CORA does not seek superiority over a strong engineering checklist.** It tests whether non-experts can coordinate rigorous engineering with a replaceable coding agent, despite substantial compute and procedural cost. A purposive comparison tied **16/16 fixed cases** with a strong executable checklist; in a selected 11-PR dossier, 70 of 92 evidence obligations were not observed **in that dossier**, not diagnosed as defects. Forty-four briefings were modeled; **no people were tested**. Human comprehension, effectiveness and value for money remain unvalidated hypotheses.
 
 ## Cognitive research and runtime (iKant-EDU)
 
 **[iKant-EDU](https://github.com/Luke883i/iKant-EDU)** is an experimental **Node.js ≥22.13** cognitive-coordination system. One `cognitiveTurn` core combines semantic, epistemic, planning, social and reflective faculties; **StateVault** owns bounded state and memory. A replaceable language provider supplies text, not authority.
 
-Runtime surfaces include local Node tests, **MCP stdio**, HTTP/demo and session-chat adapters, and an opt-in **OpenAI Responses API** bridge requiring credentials and permission. A ChatGPT prompt does not automatically connect the native host to Node. The proposed five-arm same-model test has not established independent utility or causal uplift.
+Runtime surfaces include local Node tests, **MCP stdio**, HTTP/demo and session-chat adapters, and an opt-in **OpenAI Responses API** bridge requiring credentials and permission. A ChatGPT prompt does not automatically connect the native host to Node. The proposed five-arm same-model test has not established independent utility or causal uplift. iKant's qualified local epistemic-semantic superiority concerns explicit admission, attribution, refusal and revision compared with the same unwrapped LLM without equivalent external controls; it is not general intelligence, truthfulness or measured net benefit. Structured cognitive contributions cross the Host-language JSONL relay with request correlation and SHA-256; opt-in governed routes use Ed25519 policies and witness checkpoints. [Protocol](https://github.com/Luke883i/iKant-EDU/blob/1ece6d3147c53e83e62b5e3df3d4cb603597f0b6/docs/EDU_HOST_LANGUAGE_BRIDGE.md) · [Trust boundary](https://github.com/Luke883i/iKant-EDU/blob/1ece6d3147c53e83e62b5e3df3d4cb603597f0b6/docs/LOCAL_GOVERNANCE_TRUST_BOUNDARY.md). A digest does not prove truth, a signature does not prove semantic correctness, and the neural black box remains opaque.
 
 
 ## Proposed epistemic operating environment (EVRIA)
@@ -104,7 +108,7 @@ A local browser/journal pilot exists, but there is **no verified integration** o
 
 ## Experimental applications and engineering lessons
 
-**ICTC, TEDDY, Juriscribe, NILO and LUMEN are experimental prototypes: not enterprise-ready, safe enterprise use has not been demonstrated or claimed, and no independent enterprise certification or production-security assurance is claimed.** They are learning laboratories for AI-assisted software development, using iKant/CORA in ChatGPT Edu / Projects and **replaceable AI coding agents using CORA-METHOD**, not proof that CORA authored or executed each historical commit. Learning, cross-project transfer and cost-effectiveness remain research hypotheses. **Closed and unmaintained:** Juriscribe is not suitable for legal or professional reliance.
+**ICTC, TEDDY, Juriscribe, NILO and LUMEN are experimental prototypes: not enterprise-ready, safe enterprise use has not been demonstrated or claimed, and no independent enterprise certification or production-security assurance is claimed.** They are learning laboratories for AI-assisted software development, using iKant/CORA in ChatGPT Edu / Projects and **replaceable AI coding agents using CORA-METHOD**, not proof that CORA authored or executed each historical commit. Learning, cross-project transfer and cost-effectiveness remain research hypotheses. **Closed and unmaintained:** Juriscribe is not suitable for legal or professional reliance. All five repositories were archived at the 12 December 2026 public snapshot; these are retrospective learning laboratories, not active product candidates.
 
 | Prototype | Engineering lesson | Original Git source |
 | --- | --- | --- |
@@ -112,12 +116,14 @@ A local browser/journal pilot exists, but there is **no verified integration** o
 | [Teddy](https://github.com/Luke883i/teddy) | Trusted browser origins and CSRF denials must be distinguished from a page that loads. | [`f04a124ac0`](https://github.com/Luke883i/teddy/commit/f04a124ac024988c1a55884be1560b156f6e574f) |
 | [LUMEN](https://github.com/Luke883i/lumen) | “No results” is different from network failure; recovery must be honest. | [`1ccb6fd0f7`](https://github.com/Luke883i/lumen/commit/1ccb6fd0f7b74832a2f5bf64e27e38704e15cb30) |
 | [NILO](https://github.com/Luke883i/NILO) | A short keypress must survive game frame/state transitions. | [`32e7935fbf`](https://github.com/Luke883i/NILO/commit/32e7935fbf425c7c513c95862c019230e74d014c) |
-| [Juriscribe](https://github.com/Luke883i/juriscribe) | Archived, unmaintained historical legal-research prototype; no safe legal reliance. | [Repository history](https://github.com/Luke883i/juriscribe) |
+| [Juriscribe](https://github.com/Luke883i/juriscribe) | Archived, unmaintained historical legal-research prototype; no safe legal reliance. | [Repository history](https://github.com/Luke883i/juriscribe) · [`b4d24a229e`](https://github.com/Luke883i/juriscribe/commit/b4d24a229ec50d5bdb6434597c7599ce579d4fe0) |
 
 CORA also challenges its own verification tools: [`4db17ab598`](https://github.com/Luke883i/cora/commit/4db17ab598c1bfbee823d5161c536c29818fa181) repaired a physical JSON mutant harness; [`f98690d0b1`](https://github.com/Luke883i/cora/commit/f98690d0b19b9e40dae05ebfccb70afedaee2bbc) strengthened a checker against composite mutant survivors. A source commit identifies a change and its test intent, not independent production execution, AI authorship or user benefit.
 
 ## Evidence and archive
 
 [Programme registry](PROGRAMME.json) · [Original academic PDFs](theses/) · [Historical baseline](history/README.md) · [CORA research dossier](https://github.com/Luke883i/cora/tree/main/research/decision-ready-assurance)
+
+**Scientific reading routes:** [ROA theoretical corpus](https://github.com/Luke883i/ROA/blob/519a85bb15e8a964ce2f4d2cb6fdba44ab2382e7/README.md) · [CORA engineering assurance](https://github.com/Luke883i/cora/blob/6e22d7d0f75829d4fceed442416cd2bf532f22b5/docs/CONVERGENT_ASSURANCE.md) · [iKant cognitive architecture](https://github.com/Luke883i/iKant-EDU/blob/1ece6d3147c53e83e62b5e3df3d4cb603597f0b6/docs/COGNITIVE_RESPONSIBILITIES.md). The open research programme distinguishes formal sufficiency, domain adequacy, functional attribution, cognitive benefit, engineering benefit, cross-domain transfer and human–AI collaboration. A conventional implementation preserving the same observable distinctions and guarantees at lower cost is a valid comparator. No independent scientific validation or human effectiveness trial is claimed.
 
 All repository-local architecture, verification and release decisions remain authoritative for their own product. Git identity, tests, external runtime evidence and approval are not interchangeable.
